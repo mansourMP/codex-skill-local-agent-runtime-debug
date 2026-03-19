@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Runtime Debug"
+  short_description: "Debug local runtime queue and worker failures"
+  default_prompt: "Debug why my local agent runtime is stuck, verify runtime and worker health, inspect queue and claim flow, and identify whether the failure is in startup, claim, execution, or connector-triggered routing."
